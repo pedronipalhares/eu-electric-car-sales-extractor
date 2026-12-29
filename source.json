@@ -1,0 +1,22 @@
+{
+  "name": "European Union · Electric car sales",
+  "hosts": [
+    "alternative-fuels-observatory.ec.europa.eu"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "eu_electric_car_sales",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "EU_ELECTRIC_CAR_SALES_SHARE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
